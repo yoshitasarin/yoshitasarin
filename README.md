@@ -4,8 +4,6 @@
 
 **MASTER OF AI STUDENT &nbsp;/&nbsp; INDUSTRIAL ENGINEER**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=800&color=60A5FA&center=true&vCenter=true&width=520&lines=Machine+learning+%E2%9C%A6+NLP+%E2%9C%A6+Robotics;From+robotic+hands+to+language+models;Engineering+%2B+AI+for+robotics+and+space" />
-
 <a href="https://doi.org/10.1504/IJMRS.2026.10078007"><img src="https://img.shields.io/badge/Publication-IJMRS%202026-1e3a8a?style=flat-square" /></a>
 <a href="https://www.linkedin.com/in/yoshita-sarin-56a817267/"><img src="https://img.shields.io/badge/LinkedIn-Yoshita%20Sarin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:yoshitasarin@gmail.com"><img src="https://img.shields.io/badge/Email-yoshitasarin%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=white" /></a>
