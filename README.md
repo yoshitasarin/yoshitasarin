@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=160&section=header&text=Yoshita%20Sarin&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%C2%B7%20Robotics%20%C2%B7%20Space%20Tech&descAlignY=60&descSize=16" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=160&section=header&text=Yoshita%20Sarin&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20Robotics&descAlignY=60&descSize=16" />
 
 **MASTER OF AI STUDENT &nbsp;/&nbsp; INDUSTRIAL ENGINEER**
 
